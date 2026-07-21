@@ -57,22 +57,6 @@ evaluator all share exactly the same behaviour.
 
 ---
 
-## 🚀 Run locally
-
-Requires **Python 3.9+**.
-
-```bash
-# 1. (Optional) create and activate a virtual environment
-python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-
-# 2. Install dependencies
-pip install -r requirements.txt
-
-# 3. Launch the app
-streamlit run app.py
-```
-
 Streamlit will open the app in your browser (default: http://localhost:8501).
 
 ### Run the helper scripts
