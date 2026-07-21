@@ -1,0 +1,9 @@
+# Core app dependencies (needed to run the Streamlit app, app.py)
+streamlit>=1.30
+vaderSentiment>=3.3.2
+pandas>=2.0
+
+# Only needed for the offline evaluation script, evaluate.py.
+# It is pure-wheel and installs cleanly on Streamlit Community Cloud, so it is
+# safe to leave here; remove it if you want the leanest possible deployment.
+scikit-learn>=1.3
